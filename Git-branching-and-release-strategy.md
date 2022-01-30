@@ -1,0 +1,8 @@
+## We follow simple yet powerful branching and release strategy called the Git Mainflow model.
+- ##### ![GitMainFlow](https://github.com/airavata-courses/DCoders/blob/main/gitflow.png)
+
+#### Git etiquette
+
+ - Follow the standard git commit message.
+   - #<issue-id>: story/bugfix
+   - Followed by short description of the commit
