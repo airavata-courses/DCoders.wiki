@@ -4,5 +4,5 @@
 #### Git etiquette
 
  - Follow the standard git commit message.
-   - #<issue-id>: story/bugfix
+   - #<issue-id>-<sprint/milestone>: story/bugfix
    - Followed by short description of the commit
