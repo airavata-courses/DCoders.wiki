@@ -8,9 +8,14 @@
 
   ``` docker-compose up ```
 
-  - ``` docker run -it -p 27017:27017
+  - Running standalone docker images
+
+   ``` docker run -it -p 27017:27017 mongo:4.0.4 ```
+
+   ``` docker run -it -p 8080:8080 -e "SPRING_DATA_MONGODB_HOST={docker_host_mongo}" vinayakasgadag/dcoders-user-management:latest ```
 
 - Datasource service
+
   ``` docker run -it -p 8000:8000 vinayakasgadag/decoders-datasource:latest ```
 
 - ApiGateway service
