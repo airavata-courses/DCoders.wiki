@@ -1,5 +1,6 @@
 ## We follow simple yet powerful branching and release strategy called the Git Mainflow model.
-- ##### ![GitMainFlow](https://github.com/airavata-courses/DCoders/blob/main/gitflow.png)
+
+- ![GitMainFlow](https://github.com/airavata-courses/DCoders/blob/main/gitflow.png)
 
 #### Git etiquette
 
