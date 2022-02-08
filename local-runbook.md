@@ -20,4 +20,22 @@
 
 - ApiGateway service
 
+  ``` cd api_gateway ```
+
+  ``` npm install ```
+
+  ``` node gateway.js ```
+
+  - Run using docker
+
+    ``` docker run -it -p 8081:8081 vinayakasgadag/dcoders-api-gateway ```
+
 - UI
+
+  ``` cd weather_ui ```
+
+  ``` npm install ```
+
+  ``` npm start ```
+
+  - Access UI using *http://localhost:3000/*
