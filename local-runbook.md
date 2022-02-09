@@ -37,5 +37,8 @@
   ``` npm install ```
 
   ``` npm start ```
+  
+  - Run using docker
+    ```  docker run -it -p 3000:3000 vinayakasgadag/dcoders-weather-ui```
 
   - Access UI using *http://localhost:3000/*
