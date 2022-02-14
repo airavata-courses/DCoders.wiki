@@ -1,6 +1,6 @@
 ## Follow the below steps to run the application locally
 
-1. UserManagement Service
+### 1. UserManagement Service
 - UserManagement service **using docker-compose**
   - git checkout feature/3-user-management-service
 
@@ -17,11 +17,12 @@
 
   ``` docker run -it -p 8080:8080 vinayakasgadag/dcoders-user-management:latest ```
 
-2. Datasource Service
+### 2. Datasource Service
 - Datasource service
 
   ``` docker run -it -p 8000:8000 vinayakasgadag/decoders-datasource:latest ```
 
+### 3. ApiGateway service
 - Run ApiGateway service locally **without docker**
   - git checkout feature/4-api-gateway
 
@@ -35,7 +36,7 @@
 
   ``` docker run -it -p 8081:8081 vinayakasgadag/dcoders-api-gateway ```
 
-3. UI
+### 4. UI
 - UI: Run locally **without docker**
   - git checkout feature/12-weather-ui
 
