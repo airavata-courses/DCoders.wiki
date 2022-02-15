@@ -23,7 +23,7 @@
   ``` docker run -it -p 8000:8000 vinayakasgadag/decoders-datasource:latest ```
 
 ### 3. ApiGateway service
-- Run ApiGateway service locally **without docker**
+- Run ApiGateway service locally (recommended) **without docker**
   - git checkout feature/4-api-gateway
 
   ``` cd api_gateway ```
