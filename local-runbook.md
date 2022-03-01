@@ -2,7 +2,6 @@
 
 ### 1. UserManagement Service
 - UserManagement service **using docker-compose**
-  - git checkout feature/3-user-management-service
 
   ``` cd UserManagement ```
 
@@ -24,7 +23,6 @@
 
 ### 3. ApiGateway service
 - Run ApiGateway service locally (recommended) **without docker**
-  - git checkout feature/4-api-gateway
 
   ``` cd api_gateway ```
 
@@ -38,7 +36,6 @@
 
 ### 4. UI
 - UI: Run locally **without docker**
-  - git checkout feature/12-weather-ui
 
   ``` cd weather_ui ```
 
