@@ -1,0 +1,3 @@
+- We are using an open-source declarative CI/CD tool called 'Concourse'.
+- The CI/CD tool is running as a scalable service in the K8S cluster.
+- Each microservice has its own pipeline created and has two stages (build + deploy).
