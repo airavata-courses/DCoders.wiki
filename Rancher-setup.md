@@ -1,0 +1,1 @@
+## Follow the below steps to setup rancher on Jetstream2
