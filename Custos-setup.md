@@ -3,8 +3,26 @@
  - One for rancher, and three for creating k8s cluster
 
 ### Deploy Rancher
- - Download the code 'cloudman'
- - Register rancher instance with domain (request AI/TA)
+ - Download the code [cloudman](https://airavata.slack.com/files/U030JR7JXDF/F03CA28HZ6J/cloudman.zip)
+ - Register rancher instance IP with domain (request AI/TA) - It will look like this, js2-xxx-xxx.jetstream-cloud.org
  - get the hostname by running ``` nslookup <ip-address> ```
- - Update sample.ini and replace controller and agents with the hostname
- - Update `` ansible_user='exouser' ``, `` ansible_user_password='<pwd>' ``, and `` ansible_ssh_private_key_file=<path to id_rsa> `` 
+ - Update cloudman/cloudman-boot/inventory/sample.ini and replace controller and agents with the hostname
+ - Update `` ansible_user='exouser' ``, `` ansible_user_password='<pwd>' ``, and `` ansible_ssh_private_key_file=<path to local machine id_rsa> ``
+ - Update cloudman/cloudman-boot/playbook.yml, remove "rke" if present, under the section 'tags: ["controller", "agent", "rke"]'
+ - Run the ansible playbook from your local machine, ``` ansible-playbook -i inventory/sample.ini playbook.yml ```
+
+ - `` * The above commands will setup the environment to deploy rancher. Now, install the rancher using helm chart ``
+ - Login to jetstream2 VM using ssh, ``` ssh <ip> ```
+ - Add helm repo, ``` helm repo add rancher https://releases.rancher.com/server-charts/stable ```
+ - ``` kubectl create namespace cattle-system ```
+ - Update helm repos, ``` helm repo update ```
+ - Install rancher,
+   ``` helm install -n cattle-system rancher rancher/rancher --set hostname=HOSTNAME --set ingress.tls.source=letsEncrypt --set letsEncrypt.email="vgadag@iu.edu" --set letsEncrypt.environment="production" --set letsEncrypt.ingress.class=nginx  Step 2 : Bootstrap K8 Cluster on Bare Metals Servers With Rancher ```
+ - Replace HOSTNAME with your hostname and email with your email
+ - Check if all the services are up and running
+   ``` kubectl get all --all-namespaces ```
+ -  Follow the document from team [terra](https://github.com/airavata-courses/terra/wiki/Installing-Rancher---Step--1) if you get certificate error while accessing the rancher ui
+ - Wait for few minutes to access the rancher from UI
+ - Access the rancher UI using hostname:<nodeport>, nodeport starts from 3000 and above
+   ``` kubectl get svc -n ingress-nginx ```
+   ``` js2-xxx-xxx.jetstream-cloud.org:<nodeport> ```
