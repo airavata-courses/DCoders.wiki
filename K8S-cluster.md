@@ -1,7 +1,7 @@
 ## K8S cluster configuration
 - master and 2 nodes
 
-### Dashboard
+## Dashboard
 
 - All the microservices are deployed into the default namespace.
 
