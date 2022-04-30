@@ -23,7 +23,7 @@
    ``` kubectl get all --all-namespaces ```
  -  Follow the document from team [terra](https://github.com/airavata-courses/terra/wiki/Installing-Rancher---Step--1) if you get certificate error while accessing the rancher ui
  - Wait for few minutes to access the rancher from UI
- - Access the rancher UI using hostname:<nodeport>, nodeport starts from 3000 and above
+ - Access the rancher UI using hostname:nodeport, nodeport starts from 3000 and above
    ``` kubectl get svc -n ingress-nginx ```
    ``` js2-xxx-xxx.jetstream-cloud.org:<nodeport> ```
  - User name is 'admin' and create password for the first login and follow the 'k8s setup' section to start with k8s cluster setup
