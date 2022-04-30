@@ -26,3 +26,12 @@
  - Access the rancher UI using hostname:<nodeport>, nodeport starts from 3000 and above
    ``` kubectl get svc -n ingress-nginx ```
    ``` js2-xxx-xxx.jetstream-cloud.org:<nodeport> ```
+ - User name is 'admin' and create password for the first login and follow the 'k8s setup' section to start with k8s cluster setup
+<img width="2560" alt="Screen Shot 2022-04-30 at 2 35 44 PM" src="https://user-images.githubusercontent.com/52463165/166118302-b1eead9a-cd9b-4a07-a81c-66e193eb304d.png">
+
+<img width="2560" alt="Screen Shot 2022-04-30 at 2 35 44 PM" src="https://user-images.githubusercontent.com/52463165/166118306-59bdfbb4-e65f-4ffc-a31c-8dad2a06ed8c.png">
+
+
+
+
+
