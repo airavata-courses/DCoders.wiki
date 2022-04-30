@@ -1,4 +1,3 @@
-## Custos setup
 ### Requirements
  - Create four VMs on jetstream2
  - One for rancher, and three for creating k8s cluster
