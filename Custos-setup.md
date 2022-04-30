@@ -36,6 +36,29 @@
 <img width="2560" alt="Screen Shot 2022-04-30 at 2 35 36 PM" src="https://user-images.githubusercontent.com/52463165/166118326-62520fff-f37d-4f4e-92b6-9bbc996a66d9.png">
 
 
+### Add K8S cluster
+ - Login to rancher and click on add cluster
+
+ -  <img width="150" alt="Screen Shot 2022-04-30 at 2 45 17 PM" src="https://user-images.githubusercontent.com/52463165/166118607-93bdd859-0e0d-4965-bafd-a1133de4e105.png">
+
+ - Select 'Create a new kubernetes cluster using existing nodes'
+
+ -  <img width="150" alt="Screen Shot 2022-04-30 at 2 46 29 PM" src="https://user-images.githubusercontent.com/52463165/166118655-4e1d5585-3ab8-4c31-804a-066688974d15.png">
+
+ - Give a name to cluster and scroll down to bottom of the page and click on next
+ - Add public ip under the cluster options and select node roles for the first VM and just worker role for the rest of the VM
+
+ -  <img width="300" alt="Screen Shot 2022-04-30 at 2 49 34 PM" src="https://user-images.githubusercontent.com/52463165/166118776-730998c4-25a9-4d36-8dcf-5f70c80a3711.png">
+
+ - Copy the docker command and run in all the VMs and click on done
+ - Wait for 5/10 mins and cluster will be in active state
+
+ -  <img width="300" alt="Screen Shot 2022-04-30 at 2 52 54 PM" src="https://user-images.githubusercontent.com/52463165/166118900-c0be33ec-a670-41c1-a52f-90147952f1ed.png">
+
+
+
+
+
 
 
 
