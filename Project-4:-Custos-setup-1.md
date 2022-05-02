@@ -56,8 +56,6 @@
  -  <img width="300" alt="Screen Shot 2022-04-30 at 2 52 54 PM" src="https://user-images.githubusercontent.com/52463165/166118900-c0be33ec-a670-41c1-a52f-90147952f1ed.png">
 
 
-## Test using Python SDK Client
-
 
 
 
