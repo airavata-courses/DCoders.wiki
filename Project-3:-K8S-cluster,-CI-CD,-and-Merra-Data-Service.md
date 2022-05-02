@@ -14,7 +14,9 @@
 
 
 ## Merra Data Service
-  
+- Build and deploy pipeline gets triggered if something committed to GitHub
+- Concourse pipeline is configured in such a way that it builds the docker image -> pushes to docker hub -> deploys to Kubernetes cluster
+- Below is the example plot from the service
 
 
 ## Dashboard
