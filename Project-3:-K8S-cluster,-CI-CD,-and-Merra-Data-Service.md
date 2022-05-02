@@ -18,6 +18,7 @@
 - Concourse pipeline is configured in such a way that it builds the docker image -> pushes to docker hub -> deploys to Kubernetes cluster
 - Below is the example plot from the service
 
+<img width="630" alt="Screen Shot 2022-04-19 at 12 48 28 AM" src="https://user-images.githubusercontent.com/50166357/166339758-58c239d6-af96-4873-b098-e804801a4b5c.jpeg">
 
 ## Dashboard
 
