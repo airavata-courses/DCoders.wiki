@@ -1,8 +1,15 @@
 ## K8S cluster configuration
-- master and 2 nodes
+- We have set up kubernetes with one master and 3 worker nodes
+  
+![Kubernetes](https://user-images.githubusercontent.com/52463165/166172503-e919c5cd-c858-4491-a3f0-962971c2ae27.png)
+
+
+## CI/CD setup using [concourse](https://concourse-ci.org/)
+- We have setup concourse as a distributed CI/CD tool
+- Concourse runs with one master or controller and two workers
 
 ## Dashboard
 
 - All the microservices are deployed into the default namespace.
 
-<img width="1123" alt="Screen Shot 2022-04-21 at 3 26 49 PM" src="https://user-images.githubusercontent.com/52463165/164538033-1cfdd24e-356e-4a42-b436-999bd4d9afd3.png">
+<img width="650" alt="Screen Shot 2022-04-21 at 3 26 49 PM" src="https://user-images.githubusercontent.com/52463165/164538033-1cfdd24e-356e-4a42-b436-999bd4d9afd3.png">
