@@ -8,6 +8,11 @@
 - We have setup concourse as a distributed CI/CD tool
 - Concourse runs with one master or controller and two workers
 - Concourse dashboard view
+
+
+## Architecture diagram
+
+![](https://github.com/airavata-courses/DCoders/blob/feature/31-mera-data-explore/merradata_service/Architecture%20Diagram.jpeg)
   
   
 <img width="630" alt="Screen Shot 2022-04-19 at 12 48 28 AM" src="https://user-images.githubusercontent.com/52463165/166337387-c11345f8-8a1f-4ef2-9370-3cafe35e9c69.png">
