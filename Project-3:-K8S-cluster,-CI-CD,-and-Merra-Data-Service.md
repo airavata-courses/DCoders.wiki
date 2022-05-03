@@ -12,6 +12,9 @@
   
 <img width="630" alt="Screen Shot 2022-04-19 at 12 48 28 AM" src="https://user-images.githubusercontent.com/52463165/166337387-c11345f8-8a1f-4ef2-9370-3cafe35e9c69.png">
 
+<img width="630" alt="Screen Shot 2022-05-03 at 6 03 15 AM" src="https://user-images.githubusercontent.com/52463165/166435754-e57ca718-eceb-4e46-abfe-374d494fafc4.png">
+
+
 
 ## Merra Data Service
 - Build and deploy pipeline gets triggered if something committed to GitHub
