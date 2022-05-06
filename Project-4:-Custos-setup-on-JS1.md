@@ -1,5 +1,5 @@
 ## Custos setup steps - Jetstream1
-- Create three medium instances on JS1
+- Create three medium type instances on JS1
 - Setup ssh t connect to JS1 instances from you local machine
   - Put your id_rsa.pub key on all three JS1 instances
   - Connecting to instances: 
